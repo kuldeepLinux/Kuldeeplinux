@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/hacker-banner.svg" alt="Kuldeep — Certified Ethical Hacker (CEH), Cybersecurity Specialist at HexBytes" width="100%" />
-</p>
+<h1 align="center">Kuldeep — Certified Ethical Hacker (CEH)</h1>
 
 <h3 align="center">Cybersecurity Specialist · VAPT · SOC · Ethical Hacking · Kali Linux</h3>
 
