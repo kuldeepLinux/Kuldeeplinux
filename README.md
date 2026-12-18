@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02150b,50:007a4d,100:00ff8c&height=180&section=header&text=KULDEEP&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Certified%20Ethical%20Hacker%20(CEH)&descAlignY=58&descSize=20" alt="Kuldeep — Certified Ethical Hacker" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=00FF8C&center=true&vCenter=true&width=620&lines=Cybersecurity+Specialist+%40+HexBytes;VAPT+%7C+SOC+%7C+Ethical+Hacking;Kali+Linux+%7C+OSINT+%7C+Web+Security;Finding+weaknesses+before+attackers+do" alt="Cybersecurity Specialist, VAPT, SOC, Ethical Hacking" />
+  <img src="./assets/hacker-banner.svg" alt="Kuldeep — Certified Ethical Hacker (CEH), Cybersecurity Specialist at HexBytes" width="100%" />
 </p>
 
 <h3 align="center">Cybersecurity Specialist · VAPT · SOC · Ethical Hacking · Kali Linux</h3>
